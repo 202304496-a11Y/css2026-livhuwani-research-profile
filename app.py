@@ -208,9 +208,9 @@ elif section == "Contact":
     st.markdown(
         """
         <div class="card">
-        <p><b>Email:</b> yourname@example.com</p>
-        <p><b>GitHub:</b> https://github.com/yourusername</p>
-        <p><b>LinkedIn:</b> https://linkedin.com/in/yourusername</p>
+        <p><b>Email:</b> 202304496@swave.smu.ac.za</p>
+        <p><b>Phone Number:</b> 076 670 9038</p>
+        
         </div>
         """,
         unsafe_allow_html=True
@@ -219,3 +219,4 @@ elif section == "Contact":
 # ------------------ Footer ------------------
 st.markdown("---")
 st.caption("© 2026 • CSS Modern Streamlit Research Profile")
+
